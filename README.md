@@ -7,7 +7,7 @@ Sistema academico simplificado implementado com Django, seguindo Clean Architect
 ### Opcao 1: Docker (recomendado - nao precisa instalar nada)
 
 ```bash
-git clone <repo-url>
+git clone git@github.com:furtado0x/campus_core.git
 cd campus_core
 make docker-test
 ```
@@ -40,7 +40,7 @@ poetry --version
 #### Rodando o projeto
 
 ```bash
-git clone <repo-url>
+git clone git@github.com:furtado0x/campus_core.git
 cd campus_core
 make setup   # instala deps + migracoes
 make test    # roda testes
